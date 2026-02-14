@@ -1,3 +1,7 @@
+`1.5.6`
+
+- Updated CN TL.
+
 `1.5.5`
 - Fixed alt skins not having custom drones.  
 - Added R2API_Skins dependency so that skins appear in lobby.
