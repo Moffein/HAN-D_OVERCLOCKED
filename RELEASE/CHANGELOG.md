@@ -1,3 +1,7 @@
+`1.5.7`
+
+- Updated KO TL.
+
 `1.5.6`
 
 - Updated CN TL.

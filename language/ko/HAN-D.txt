@@ -38,7 +38,7 @@
 	"MOFFEIN_HAND_BODY_SPECIAL_DESC" : "드론을 발사하여 <style=cIsDamage>270%의 피해</style>를 입히고 <style=cIsHealing>가한 피해의 40%를 회복합니다</style>. 적을 죽이거나 주 공격을 적중시켜 <style=cIsUtility>재사용 대기시간을 줄입니다</style>.",
 	
 	"MOFFEIN_HAND_BODY_SPECIAL_SPEED_NAME" : "드론 - 속도",
-	"MOFFEIN_HAND_BODY_SPECIAL_SPEED_DESC" : "Fire a drone that deals <style=cIsDamage>270% damage</style> and <style=cIsDamage>temporarily grants attack speed</style>. Kills and melee hits <style=cIsUtility>reduce cooldown</style>.",
+	"MOFFEIN_HAND_BODY_SPECIAL_SPEED_DESC" : "드론을 발사하여 <style=cIsDamage>270%의 피해</style>를 입히고 <style=cIsDamage>일시적으로 공격 속도를 증가시킵니다</style>. 적을 죽이거나 주 공격을 적중시켜 <style=cIsUtility>재사용 대기시간을 줄입니다</style>.",
 	
 	"ACHIEVEMENT_MOFFEINHANDOVERCLOCKEDSURVIVORUNLOCK_NAME" : "만능인",
 	"ACHIEVEMENT_MOFFEINHANDOVERCLOCKEDSURVIVORUNLOCK_DESCRIPTION" : "탈출정의 연료 배열로 델타 집결지에 있는 로봇 경비원을 수리하십시오.",
@@ -52,5 +52,11 @@
 	"MOFFEIN_HAND_BODY_MASTERY_SKIN_NAME" : "WOO-D",
 	"ACHIEVEMENT_MOFFEINHANDOVERCLOCKEDCLEARGAMEMONSOON_NAME" : "HAN-D: 마스터",
 	"ACHIEVEMENT_MOFFEINHANDOVERCLOCKEDCLEARGAMEMONSOON_DESCRIPTION" : "HAN-D로 몬순에서 승리하거나 소멸하십시오.",
+
+	"MOFFEIN_HAND_BODY_GRANDMASTERY_SKIN_NAME" : "RE-TRN",
+	"ACHIEVEMENT_MOFFEINHANDOVERCLOCKEDCLEARGAMETYPHOON_NAME" : "HAN-D: 그랜드 마스터",
+	"ACHIEVEMENT_MOFFEINHANDOVERCLOCKEDCLEARGAMETYPHOON_DESCRIPTION" : "HAN-D로 타이푼 또는 일식 난이도에서 승리하거나 소멸하십시오.\n<color=#8888>(타이푼 또는 그 이상 난이도만 가능합니다)</color>",
+	
+	"MOFFEIN_HAND_BODY_HOPOO_SKIN_NAME" : "HO-POO",
 	}
 }
