@@ -67,6 +67,7 @@ namespace HANDMod.Content.HANDSurvivor.Components
                     if (health.alive)
                     {
                         Destroy(this);
+                        return;
                     }
                     else
                     {
@@ -79,6 +80,11 @@ namespace HANDMod.Content.HANDSurvivor.Components
 
         private void StartSquash()
         {
+            if (!model || !model.transform)
+            {
+                Destroy(this);
+                return;
+            }
             if (onSquashedGlobal != null) onSquashedGlobal(this);
             originalScale = model.transform.localScale;
             model.transform.localScale = new Vector3(1.25f * originalScale.x, 0.05f * originalScale.y, 1.25f * originalScale.z);

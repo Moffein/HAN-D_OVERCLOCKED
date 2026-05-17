@@ -1,3 +1,7 @@
+`1.5.8`
+
+- Fixed a nullref related to squashing Solus Mines.
+
 `1.5.7`
 
 - Updated KO TL.
