@@ -25,7 +25,7 @@ namespace HANDMod.Content.HANDSurvivor
     {
         public const string HAND_PREFIX = HandPlugin.DEVELOPER_PREFIX + "_HAND_BODY_";
         public override string survivorTokenPrefix => HAND_PREFIX;
-        public override ItemDisplaysBase itemDisplays => new HANDItemDisplays();
+        //public override ItemDisplaysBase itemDisplays => new HANDItemDisplays();  //TODO: FIX
         public override UnlockableDef characterUnlockableDef => CreateUnlockableDef();
 
         private static UnlockableDef survivorUnlock;

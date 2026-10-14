@@ -1,3 +1,7 @@
+`1.5.9`
+
+- DLC4, item displays broke.
+
 `1.5.8`
 
 - Fixed a nullref related to squashing Solus Mines.

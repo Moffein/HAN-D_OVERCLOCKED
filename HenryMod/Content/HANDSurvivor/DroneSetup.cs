@@ -86,7 +86,9 @@ namespace HANDMod.Content.HANDSurvivor
 
             droneProjectileGhost.layer = LayerIndex.noCollision.intVal;
 
-            droneProjectile.GetComponent<ProjectileController>().ghostPrefab = droneProjectileGhost;
+            var dpc = droneProjectile.GetComponent<ProjectileController>();
+            dpc.ghostPrefabAddress = default;
+            dpc.ghostPrefab = droneProjectileGhost;
 
             Material droneMat = Modules.Materials.CreateHopooMaterial("DroneBody");
             Modules.Materials.SetEmission(droneMat, 3f, Color.white);
@@ -158,7 +160,9 @@ namespace HANDMod.Content.HANDSurvivor
         private static GameObject CreateDroneSpeedProjectile()
         {
             GameObject droneProjectile = LegacyResourcesAPI.Load<GameObject>("prefabs/projectiles/EngiHarpoon").InstantiateClone("HANDMod_DroneSpeedProjectile", true);
-            droneProjectile.GetComponent<ProjectileController>().ghostPrefab = droneProjectileGhost;
+            var dpc = droneProjectile.GetComponent<ProjectileController>();
+            dpc.ghostPrefabAddress = default;
+            dpc.ghostPrefab = droneProjectileGhost;
 
             HANDMod.Modules.ContentPacks.projectilePrefabs.Add(droneProjectile);
 

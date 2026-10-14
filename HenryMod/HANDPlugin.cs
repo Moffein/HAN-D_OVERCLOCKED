@@ -35,7 +35,7 @@ namespace HANDMod
     {
         public const string MODUID = "com.EnforcerGang.HANDOverclocked";
         public const string MODNAME = "HAN-D Overclocked";
-        public const string MODVERSION = "1.5.8";
+        public const string MODVERSION = "1.5.9";
 
         public const string DEVELOPER_PREFIX = "MOFFEIN";
 
@@ -60,7 +60,9 @@ namespace HANDMod
             Modules.Assets.Initialize(); // load assets and read config
             SoundBanks.Init();
             Modules.Config.ReadConfig();
-            Modules.ItemDisplays.PopulateDisplays(); // collect item display prefabs for use in our display rules
+            
+            //TODO: FIX
+            //Modules.ItemDisplays.PopulateDisplays(); // collect item display prefabs for use in our display rules
 
             new LanguageTokens();
             // survivor initialization
