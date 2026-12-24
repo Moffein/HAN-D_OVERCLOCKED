@@ -56,7 +56,7 @@ namespace HANDMod.Content.HANDSurvivor.CharacterUnlock
                 c.isTrigger = true;
             }
 
-            gameObject.layer = LayerIndex.CommonMasks.interactable.value;
+            gameObject.layer = LayerIndex.defaultLayer.intVal;
             SphereCollider interactionCollider = gameObject.AddComponent<SphereCollider>();
             interactionCollider.isTrigger = true;
             interactionCollider.radius = 3f;
@@ -113,7 +113,7 @@ namespace HANDMod.Content.HANDSurvivor.CharacterUnlock
                 c.isTrigger = true;
             }
 
-            gameObject.layer = LayerIndex.CommonMasks.interactable.value;
+            gameObject.layer = LayerIndex.defaultLayer.intVal;
             SphereCollider interactionCollider = gameObject.AddComponent<SphereCollider>();
             interactionCollider.isTrigger = true;
             interactionCollider.radius = 3f;
