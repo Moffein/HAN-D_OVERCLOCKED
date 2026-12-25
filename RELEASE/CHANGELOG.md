@@ -1,3 +1,10 @@
+`1.5.10`
+
+- Re-enabled itemdisplays, added CharacterFixer dependency.
+- Fixed startup error about layers.
+- Fixed SPEED drones not getting Drone Skins.
+- Fixed HAN-D permanently overwriting minion bodyflags.
+
 `1.5.9`
 
 - DLC4, item displays broke.

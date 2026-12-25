@@ -1,6 +1,6 @@
 {
   "name": "HAND_OVERCLOCKED",
-  "version_number": "1.5.9",
+  "version_number": "1.5.10",
   "website_url": "https://github.com/Moffein/HAN-D_OVERCLOCKED",
   "description": "Adds HAN-D, the classic robot janitor from Risk of Rain 1. Multiplayer-compatible!",
   "dependencies": [
@@ -12,6 +12,7 @@
 		"RiskofThunder-R2API_Sound-1.0.3",
 		"RiskofThunder-R2API_DamageType-1.1.1",
 		"RiskofThunder-R2API_Skins-1.4.4",
-		"Smooth_Salad-ShaderSwapper-1.0.1"
+		"Smooth_Salad-ShaderSwapper-1.0.1",
+		"score-CharacterFixer-1.0.3"
   ]
 }
