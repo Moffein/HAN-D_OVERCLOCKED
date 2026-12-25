@@ -25,7 +25,7 @@ namespace HANDMod.Content.HANDSurvivor
     {
         public const string HAND_PREFIX = HandPlugin.DEVELOPER_PREFIX + "_HAND_BODY_";
         public override string survivorTokenPrefix => HAND_PREFIX;
-        //public override ItemDisplaysBase itemDisplays => new HANDItemDisplays();  //TODO: FIX
+        public override ItemDisplaysBase itemDisplays => new HANDItemDisplays();
         public override UnlockableDef characterUnlockableDef => CreateUnlockableDef();
 
         private static UnlockableDef survivorUnlock;
@@ -580,10 +580,16 @@ namespace HANDMod.Content.HANDSurvivor
                 bool hasReplacement = DoesSkinHaveDroneReplacement(skin.skinDefParams);
                 if (hasReplacement)
                 {
+                    GameObject ghostReplacement = CreateProjectileGhostReplacementPrefab(skin, skin.skinDefParams);
                     HG.ArrayUtils.ArrayAppend(ref skin.skinDefParams.projectileGhostReplacements, new SkinDef.ProjectileGhostReplacement
                     {
                         projectilePrefab = EntityStates.HAND_Overclocked.Special.FireSeekingDrone.projectilePrefab,
-                        projectileGhostReplacementPrefab = CreateProjectileGhostReplacementPrefab(skin, skin.skinDefParams),
+                        projectileGhostReplacementPrefab = ghostReplacement,
+                    });
+                    HG.ArrayUtils.ArrayAppend(ref skin.skinDefParams.projectileGhostReplacements, new SkinDef.ProjectileGhostReplacement
+                    {
+                        projectilePrefab = EntityStates.HAND_Overclocked.Special.FireSpeedDrone.speedDroneProjectile,
+                        projectileGhostReplacementPrefab = ghostReplacement,
                     });
                 }
             }
