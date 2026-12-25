@@ -58,7 +58,7 @@ namespace HANDMod.Content.HANDSurvivor.Components.Body
                     if (characterMaster.minionOwnership && characterMaster.minionOwnership.ownerMaster == characterBody.master)
                     {
                         CharacterBody minionBody = characterMaster.GetBody();
-                        if (minionBody && !minionBody.isPlayerControlled && (minionBody.bodyFlags &= CharacterBody.BodyFlags.Mechanical) == CharacterBody.BodyFlags.Mechanical)
+                        if (minionBody && !minionBody.isPlayerControlled && (minionBody.bodyFlags & CharacterBody.BodyFlags.Mechanical) == CharacterBody.BodyFlags.Mechanical)
                         {
                             int mult = 1;
                             if ((minionBody.bodyFlags & CharacterBody.BodyFlags.Mechanical) > 0 || (minionBody.bodyFlags & CharacterBody.BodyFlags.Drone) > 0 || CheckMechanicalBody(minionBody.bodyIndex))

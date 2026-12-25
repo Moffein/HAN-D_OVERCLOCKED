@@ -580,10 +580,16 @@ namespace HANDMod.Content.HANDSurvivor
                 bool hasReplacement = DoesSkinHaveDroneReplacement(skin.skinDefParams);
                 if (hasReplacement)
                 {
+                    GameObject ghostReplacement = CreateProjectileGhostReplacementPrefab(skin, skin.skinDefParams);
                     HG.ArrayUtils.ArrayAppend(ref skin.skinDefParams.projectileGhostReplacements, new SkinDef.ProjectileGhostReplacement
                     {
                         projectilePrefab = EntityStates.HAND_Overclocked.Special.FireSeekingDrone.projectilePrefab,
-                        projectileGhostReplacementPrefab = CreateProjectileGhostReplacementPrefab(skin, skin.skinDefParams),
+                        projectileGhostReplacementPrefab = ghostReplacement,
+                    });
+                    HG.ArrayUtils.ArrayAppend(ref skin.skinDefParams.projectileGhostReplacements, new SkinDef.ProjectileGhostReplacement
+                    {
+                        projectilePrefab = EntityStates.HAND_Overclocked.Special.FireSpeedDrone.speedDroneProjectile,
+                        projectileGhostReplacementPrefab = ghostReplacement,
                     });
                 }
             }
